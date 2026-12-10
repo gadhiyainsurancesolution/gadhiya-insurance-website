@@ -32,6 +32,12 @@
     .card{border:1px solid var(--line);border-radius:14px;padding:22px;background:#fff}
     .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:23px;border:1px solid #D6E2EF}
     .card h3{margin:12px 0 5px;color:var(--dark);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+
+    .service-card{cursor:pointer;position:relative;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+    .service-card:hover,.service-card:focus-visible{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 10px 24px #102A4320;outline:none}
+    .service-card:focus-visible{outline:3px solid #D4AF3780;outline-offset:3px}
+    .service-cta{display:block;margin-top:13px;color:var(--brand);font-size:12px;font-weight:700}
+
     .about{background:#F3F7FB}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
     .about-panel{background:#fff;border:1px solid var(--line);padding:26px;border-radius:16px}
     .about-panel h3{color:var(--dark);margin-top:0}
@@ -110,18 +116,18 @@
       <h2 class="section-title" data-en="Our Services" data-gu="અમારી સેવાઓ">Our Services</h2>
       <p class="section-sub" data-en="Explore our insurance categories. Product availability and terms depend on the insurer." data-gu="અમારી વિવિધ ઇન્શ્યોરન્સ સેવાઓ વિશે જાણો. પ્લાનની ઉપલબ્ધતા અને શરતો વીમા કંપની મુજબ રહેશે.">Explore our insurance categories. Product availability and terms depend on the insurer.</p>
       <div class="cards">
-        <article class="card"><div class="ico">🛡️</div><h3 data-en="Life Insurance" data-gu="જીવન વીમો">Life Insurance</h3><p data-en="Life protection and long-term financial planning." data-gu="જીવન સુરક્ષા અને લાંબા ગાળાના નાણાકીય આયોજન માટે માર્ગદર્શન.">Life protection and long-term financial planning.</p></article>
-        <article class="card"><div class="ico">❤️</div><h3 data-en="Health Insurance" data-gu="હેલ્થ ઇન્શ્યોરન્સ">Health Insurance</h3><p data-en="Health cover options for individuals and families." data-gu="વ્યક્તિ અને પરિવાર માટે હેલ્થ કવર વિકલ્પો.">Health cover options for individuals and families.</p></article>
-        <article class="card"><div class="ico">🚗</div><h3 data-en="Car Insurance" data-gu="કાર વીમો">Car Insurance</h3><p data-en="Insurance guidance for private and business cars." data-gu="ખાનગી અને વ્યવસાયિક કાર માટે વીમા માર્ગદર્શન.">Insurance guidance for private and business cars.</p></article>
-        <article class="card"><div class="ico">🏍️</div><h3 data-en="Bike Insurance" data-gu="બાઈક વીમો">Bike Insurance</h3><p data-en="Two-wheeler insurance support and renewals." data-gu="ટુ-વ્હીલર વીમા અને રિન્યુઅલ માટે સહાય.">Two-wheeler insurance support and renewals.</p></article>
-        <article class="card"><div class="ico">🔥</div><h3 data-en="Fire Insurance" data-gu="ફાયર ઇન્શ્યોરન્સ">Fire Insurance</h3><p data-en="Information about fire and property protection cover." data-gu="આગ અને મિલકત સુરક્ષા કવર અંગે માહિતી.">Information about fire and property protection cover.</p></article>
-        <article class="card"><div class="ico">🦺</div><h3 data-en="Workmen Compensation" data-gu="વર્કમેન કમ્પન્સેશન">Workmen Compensation</h3><p data-en="Cover information for eligible employee-related risks." data-gu="કર્મચારીઓ સંબંધિત પાત્ર જોખમો માટે કવર અંગે માહિતી.">Cover information for eligible employee-related risks.</p></article>
-        <article class="card"><div class="ico">🚢</div><h3 data-en="Marine Insurance" data-gu="મરીન ઇન્શ્યોરન્સ">Marine Insurance</h3><p data-en="Transit and cargo insurance guidance." data-gu="માલસામાનના પરિવહન અને કાર્ગો વીમા અંગે માર્ગદર્શન.">Transit and cargo insurance guidance.</p></article>
-        <article class="card"><div class="ico">☀️</div><h3 data-en="Solar Insurance" data-gu="સોલર ઇન્શ્યોરન્સ">Solar Insurance</h3><p data-en="Insurance information for solar panels and systems." data-gu="સોલર પેનલ અને સિસ્ટમના વીમા અંગે માહિતી.">Insurance information for solar panels and systems.</p></article>
-        <article class="card"><div class="ico">🔐</div><h3 data-en="Cyber Insurance" data-gu="સાયબર ઇન્શ્યોરન્સ">Cyber Insurance</h3><p data-en="Learn about cover for selected cyber-related risks." data-gu="પસંદ કરેલા સાયબર સંબંધિત જોખમોના કવર વિશે જાણો.">Learn about cover for selected cyber-related risks.</p></article>
-        <article class="card"><div class="ico">👥</div><h3 data-en="Group Insurance" data-gu="ગ્રુપ ઇન્શ્યોરન્સ">Group Insurance</h3><p data-en="Group insurance options for eligible organizations." data-gu="પાત્ર સંસ્થાઓ માટે ગ્રુપ ઇન્શ્યોરન્સ વિકલ્પો.">Group insurance options for eligible organizations.</p></article>
-        <article class="card"><div class="ico">🛡️</div><h3 data-en="Security Insurance" data-gu="સિક્યુરિટી ઇન્શ્યોરન્સ">Security Insurance</h3><p data-en="Ask about available security-related insurance products." data-gu="ઉપલબ્ધ સુરક્ષા સંબંધિત વીમા પ્રોડક્ટ્સ વિશે પૂછો.">Ask about available security-related insurance products.</p></article>
-        <article class="card"><div class="ico">📜</div><h3 data-en="Surety Bond" data-gu="શ્યોરિટી બોન્ડ">Surety Bond</h3><p data-en="Guidance on surety bond requirements and options." data-gu="શ્યોરિટી બોન્ડની જરૂરિયાતો અને વિકલ્પો અંગે માર્ગદર્શન.">Guidance on surety bond requirements and options.</p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Life Insurance" data-service-gu="જીવન વીમો" aria-label="WhatsApp enquiry for Life Insurance"><div class="ico">🛡️</div><h3 data-en="Life Insurance" data-gu="જીવન વીમો">Life Insurance</h3><p data-en="Life protection and long-term financial planning." data-gu="જીવન સુરક્ષા અને લાંબા ગાળાના નાણાકીય આયોજન માટે માર્ગદર્શન.">Life protection and long-term financial planning.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Health Insurance" data-service-gu="હેલ્થ ઇન્શ્યોરન્સ" aria-label="WhatsApp enquiry for Health Insurance"><div class="ico">❤️</div><h3 data-en="Health Insurance" data-gu="હેલ્થ ઇન્શ્યોરન્સ">Health Insurance</h3><p data-en="Health cover options for individuals and families." data-gu="વ્યક્તિ અને પરિવાર માટે હેલ્થ કવર વિકલ્પો.">Health cover options for individuals and families.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Car Insurance" data-service-gu="કાર વીમો" aria-label="WhatsApp enquiry for Car Insurance"><div class="ico">🚗</div><h3 data-en="Car Insurance" data-gu="કાર વીમો">Car Insurance</h3><p data-en="Insurance guidance for private and business cars." data-gu="ખાનગી અને વ્યવસાયિક કાર માટે વીમા માર્ગદર્શન.">Insurance guidance for private and business cars.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Bike Insurance" data-service-gu="બાઈક વીમો" aria-label="WhatsApp enquiry for Bike Insurance"><div class="ico">🏍️</div><h3 data-en="Bike Insurance" data-gu="બાઈક વીમો">Bike Insurance</h3><p data-en="Two-wheeler insurance support and renewals." data-gu="ટુ-વ્હીલર વીમા અને રિન્યુઅલ માટે સહાય.">Two-wheeler insurance support and renewals.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Fire Insurance" data-service-gu="ફાયર ઇન્શ્યોરન્સ" aria-label="WhatsApp enquiry for Fire Insurance"><div class="ico">🔥</div><h3 data-en="Fire Insurance" data-gu="ફાયર ઇન્શ્યોરન્સ">Fire Insurance</h3><p data-en="Information about fire and property protection cover." data-gu="આગ અને મિલકત સુરક્ષા કવર અંગે માહિતી.">Information about fire and property protection cover.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Workmen Compensation" data-service-gu="વર્કમેન કમ્પન્સેશન" aria-label="WhatsApp enquiry for Workmen Compensation"><div class="ico">🦺</div><h3 data-en="Workmen Compensation" data-gu="વર્કમેન કમ્પન્સેશન">Workmen Compensation</h3><p data-en="Cover information for eligible employee-related risks." data-gu="કર્મચારીઓ સંબંધિત પાત્ર જોખમો માટે કવર અંગે માહિતી.">Cover information for eligible employee-related risks.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Marine Insurance" data-service-gu="મરીન ઇન્શ્યોરન્સ" aria-label="WhatsApp enquiry for Marine Insurance"><div class="ico">🚢</div><h3 data-en="Marine Insurance" data-gu="મરીન ઇન્શ્યોરન્સ">Marine Insurance</h3><p data-en="Transit and cargo insurance guidance." data-gu="માલસામાનના પરિવહન અને કાર્ગો વીમા અંગે માર્ગદર્શન.">Transit and cargo insurance guidance.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Solar Insurance" data-service-gu="સોલર ઇન્શ્યોરન્સ" aria-label="WhatsApp enquiry for Solar Insurance"><div class="ico">☀️</div><h3 data-en="Solar Insurance" data-gu="સોલર ઇન્શ્યોરન્સ">Solar Insurance</h3><p data-en="Insurance information for solar panels and systems." data-gu="સોલર પેનલ અને સિસ્ટમના વીમા અંગે માહિતી.">Insurance information for solar panels and systems.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Cyber Insurance" data-service-gu="સાયબર ઇન્શ્યોરન્સ" aria-label="WhatsApp enquiry for Cyber Insurance"><div class="ico">🔐</div><h3 data-en="Cyber Insurance" data-gu="સાયબર ઇન્શ્યોરન્સ">Cyber Insurance</h3><p data-en="Learn about cover for selected cyber-related risks." data-gu="પસંદ કરેલા સાયબર સંબંધિત જોખમોના કવર વિશે જાણો.">Learn about cover for selected cyber-related risks.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Group Insurance" data-service-gu="ગ્રુપ ઇન્શ્યોરન્સ" aria-label="WhatsApp enquiry for Group Insurance"><div class="ico">👥</div><h3 data-en="Group Insurance" data-gu="ગ્રુપ ઇન્શ્યોરન્સ">Group Insurance</h3><p data-en="Group insurance options for eligible organizations." data-gu="પાત્ર સંસ્થાઓ માટે ગ્રુપ ઇન્શ્યોરન્સ વિકલ્પો.">Group insurance options for eligible organizations.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Security Insurance" data-service-gu="સિક્યુરિટી ઇન્શ્યોરન્સ" aria-label="WhatsApp enquiry for Security Insurance"><div class="ico">🛡️</div><h3 data-en="Security Insurance" data-gu="સિક્યુરિટી ઇન્શ્યોરન્સ">Security Insurance</h3><p data-en="Ask about available security-related insurance products." data-gu="ઉપલબ્ધ સુરક્ષા સંબંધિત વીમા પ્રોડક્ટ્સ વિશે પૂછો.">Ask about available security-related insurance products.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
+        <article class="card service-card" tabindex="0" role="link" data-service-en="Surety Bond" data-service-gu="શ્યોરિટી બોન્ડ" aria-label="WhatsApp enquiry for Surety Bond"><div class="ico">📜</div><h3 data-en="Surety Bond" data-gu="શ્યોરિટી બોન્ડ">Surety Bond</h3><p data-en="Guidance on surety bond requirements and options." data-gu="શ્યોરિટી બોન્ડની જરૂરિયાતો અને વિકલ્પો અંગે માર્ગદર્શન.">Guidance on surety bond requirements and options.<span class="service-cta" data-en="Click to enquire on WhatsApp →" data-gu="WhatsApp પર પૂછપરછ કરવા ક્લિક કરો →">Click to enquire on WhatsApp →</span></p></article>
       </div>
     </div>
   </section>
@@ -174,6 +180,27 @@
   }
   langBtn.addEventListener("click", () => setLanguage(currentLang === "en" ? "gu" : "en"));
   document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Clicking any insurance service opens WhatsApp with a ready-to-send enquiry.
+  // The visitor reviews the message and presses Send in WhatsApp.
+  document.querySelectorAll(".service-card").forEach(card => {
+    const openServiceWhatsApp = () => {
+      const service = currentLang === "gu" ? card.dataset.serviceGu : card.dataset.serviceEn;
+      const message = currentLang === "gu"
+        ? `નમસ્તે નિશાંતભાઈ, મને ${service} વિશે વધુ માહિતી અને માર્ગદર્શન જોઈએ છે. કૃપા કરીને મને વિગતો મોકલશો.`
+        : `Hello Nishant, I would like to know more about ${service}. Please share the details and guide me.`;
+      const whatsappUrl = "https://wa.me/919664530594?text=" + encodeURIComponent(message);
+      window.open(whatsappUrl, "_blank", "noopener");
+    };
+    card.addEventListener("click", openServiceWhatsApp);
+    card.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openServiceWhatsApp();
+      }
+    });
+  });
+
   const saveContactBtn = document.getElementById("saveContact");
   if (saveContactBtn) {
     saveContactBtn.addEventListener("click", () => {
