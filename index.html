@@ -63,6 +63,16 @@
 
     @media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{gap:10px}}
     @media(max-width:480px){.cards{grid-template-columns:1fr}.navlinks a{display:none}.hero{padding:45px 0}.profile{max-width:360px;margin:auto}}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+    .btn-icon{width:18px;height:18px;flex:0 0 18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .dc-actions .btn-icon{width:19px;height:19px}
+
+
+    .instagram-follow{display:flex;align-items:center;justify-content:center;gap:10px;width:max-content;max-width:100%;margin:16px auto 0;padding:10px 18px;border:1px solid #D4AF37;border-radius:999px;background:linear-gradient(135deg,#833AB4,#C13584 55%,#F77737);color:#fff;font-weight:700;font-size:14px;box-shadow:0 5px 15px #833AB425;transition:transform .2s,box-shadow .2s}
+    .instagram-follow:hover{transform:translateY(-2px);box-shadow:0 8px 20px #833AB440}
+    .instagram-icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 20px}
+
   </style>
 </head>
 <body>
@@ -101,11 +111,19 @@
         <div class="dc-detail"><span>✉</span><a href="mailto:gadhiyainsurancesolution@gmail.com">gadhiyainsurancesolution@gmail.com</a></div>
         <div class="dc-detail"><span>⌖</span><span data-en="Bhavnagar, Gujarat" data-gu="ભાવનગર, ગુજરાત">Bhavnagar, Gujarat</span></div>
         <div class="dc-actions">
-          <a class="btn gold-btn" href="https://wa.me/919664530594" target="_blank" rel="noopener" data-en="WhatsApp" data-gu="WhatsApp">WhatsApp</a>
-          <button class="btn secondary" type="button" id="saveContact" data-en="Save Contact" data-gu="કોન્ટેક્ટ સેવ કરો">Save Contact</button>
-          <a class="btn secondary" href="tel:+919664530594" data-en="Call Now" data-gu="કૉલ કરો">Call Now</a>
-          <button class="btn secondary" type="button" id="shareCard" data-en="Share Card" data-gu="કાર્ડ શેર કરો">Share Card</button>
+          <a class="btn gold-btn" href="https://wa.me/919664530594" target="_blank" rel="noopener" data-en="WhatsApp" data-gu="WhatsApp"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.3-4.7A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="M8.5 7.8c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.8c.3.1.4.3.4.5 0 .3-.1.8-.5 1.1-.4.4-1.1.6-1.8.5-1-.1-2.3-.7-3.6-1.8-1.1-.9-1.9-2.1-2.2-3.1-.3-.9-.1-1.8.3-2.3Z"/></svg><span>WhatsApp</span></a>
+          <button class="btn secondary" type="button" id="saveContact" data-en="Save Contact" data-gu="કોન્ટેક્ટ સેવ કરો"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.5-3 2.4-4.6 5.5-4.6s5 1.6 5.5 4.6M18 8v7M14.5 11.5h7"/></svg><span>Save Contact</span></button>
+          <a class="btn secondary" href="tel:+919664530594" data-en="Call Now" data-gu="કૉલ કરો"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.4 5.4l1.6-2 4 1.5v3c0 1.1-.9 2-2 2C10 19 5 14 5 7.5c0-1.1.9-2 2-2Z"/></svg><span>Call Now</span></a>
+          <button class="btn secondary" type="button" id="shareCard" data-en="Share Card" data-gu="કાર્ડ શેર કરો"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.5-4.5M8.2 13.2l7.5 4.5"/></svg><span>Share Card</span></button>
         </div>
+        <a class="instagram-follow" href="https://www.instagram.com/gadhiyainsurancesolution/" target="_blank" rel="noopener noreferrer" aria-label="Follow Gadhiya Insurance Solutions on Instagram">
+          <svg class="instagram-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="18" cy="6" r="1"></circle>
+          </svg>
+          <span data-en="Follow us on Instagram" data-gu="Instagram પર અમને Follow કરો">Follow us on Instagram</span>
+        </a>
         <p class="dc-tagline" data-en="Your trusted partner for insurance guidance." data-gu="ઇન્શ્યોરન્સ માર્ગદર્શન માટે તમારો વિશ્વાસુ સાથી.">Your trusted partner for insurance guidance.</p>
       </aside>
     </div>
@@ -151,9 +169,9 @@
       <div class="contact-box">
         <h2 data-en="Let's connect" data-gu="ચાલો, જોડાઈએ">Let's connect</h2>
         <p data-en="For information or an enquiry, contact us directly." data-gu="વધુ માહિતી અથવા પૂછપરછ માટે સીધો સંપર્ક કરો.">For information or an enquiry, contact us directly.</p>
-        <a class="btn" href="https://wa.me/919664530594" target="_blank" rel="noopener" data-en="WhatsApp Us" data-gu="WhatsApp કરો">WhatsApp Us</a>
-        <a class="btn" href="tel:+919664530594" data-en="Call Us" data-gu="કૉલ કરો">Call Us</a>
-        <a class="btn" href="mailto:gadhiyainsurancesolution@gmail.com" data-en="Email Us" data-gu="ઈમેઇલ કરો">Email Us</a>
+        <a class="btn" href="https://wa.me/919664530594" target="_blank" rel="noopener" data-en="WhatsApp Us" data-gu="WhatsApp કરો"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.3-4.7A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="M8.5 7.8c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.8c.3.1.4.3.4.5 0 .3-.1.8-.5 1.1-.4.4-1.1.6-1.8.5-1-.1-2.3-.7-3.6-1.8-1.1-.9-1.9-2.1-2.2-3.1-.3-.9-.1-1.8.3-2.3Z"/></svg><span>WhatsApp Us</span></a>
+        <a class="btn" href="tel:+919664530594" data-en="Call Us" data-gu="કૉલ કરો"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.4 5.4l1.6-2 4 1.5v3c0 1.1-.9 2-2 2C10 19 5 14 5 7.5c0-1.1.9-2 2-2Z"/></svg><span>Call Us</span></a>
+        <a class="btn" href="mailto:gadhiyainsurancesolution@gmail.com" data-en="Email Us" data-gu="ઈમેઇલ કરો"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email Us</span></a>
         <p class="note" style="color:#E5EDF5">gadhiyainsurancesolution@gmail.com · Bhavnagar, Gujarat</p>
       </div>
     </div>
