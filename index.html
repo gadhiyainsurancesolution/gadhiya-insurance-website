@@ -40,6 +40,11 @@
     .contact-box .btn{background:#fff;color:var(--dark);border-color:var(--gold);margin:5px}
     footer{background:#081827;color:#EAF1F8;border-top:3px solid var(--gold);padding:25px 0;text-align:center;font-size:13px}
     footer p{margin:4px}
+
+    .visitor-counter{margin:18px auto 0;padding:12px 18px;max-width:280px;border:1px solid #D4AF37;border-radius:12px;background:#102A43;color:#fff;text-align:center}
+    .visitor-counter-label{display:block;color:#E6C96A;font-weight:700;font-size:13px;margin-bottom:4px}
+    .visitor-counter .counterapi{display:flex;justify-content:center;align-items:center;color:#fff;font-size:24px;font-weight:800}
+
     .note{font-size:12px;color:var(--muted);margin-top:16px}
 
     .digital-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#071a2b 0%,#102A43 58%,#1D4E89 100%);color:#fff;border:1px solid #D4AF37;border-radius:22px;padding:25px;box-shadow:0 18px 45px #102a432b}
@@ -159,6 +164,10 @@
     <p><strong>Gadhiya Insurance Solutions</strong> · Bhavnagar, Gujarat</p>
     <p data-en="Insurance guidance | Clear information | Personal support" data-gu="ઇન્શ્યોરન્સ માર્ગદર્શન | યોગ્ય માહિતી | વ્યક્તિગત સહાય">Insurance guidance | Clear information | Personal support</p>
     <p>© <span id="year"></span> Gadhiya Insurance Solutions</p>
+    <div class="visitor-counter" aria-label="Website visitor counter">
+      <span class="visitor-counter-label">કુલ મુલાકાતીઓ | Total Visitors</span>
+      <div class="counterapi" style="min-height:44px"></div>
+    </div>
   </div>
 </footer>
 <script>
@@ -212,5 +221,6 @@
   }
 
 </script>
+  <script src="https://counterapi.com/c.js?ns=gadhiya-insurance-website.netlify.app" async></script>
 </body>
 </html>
